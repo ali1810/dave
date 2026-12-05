@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ali1810.github.io/dave/sitemap.xml
+Sitemap: https://davevictory.com/sitemap.xml
